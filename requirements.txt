@@ -5,5 +5,5 @@ scikit-learn==1.9.1
 xgboost==3.4.1
 scipy==1.18.1
 requests==2.34.2
-plotly==7.1.0
+plotly==7.2.0
 python-dotenv==1.2.4
